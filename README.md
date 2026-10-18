@@ -1,13 +1,13 @@
 # Stylianos Fragkiadakis
 
-**Conversational AI / LLM Quality Engineer** · Heidenheim an der Brenz, Germany
+**Conversational AI Developer** · Heidenheim an der Brenz, Germany
 
 I build AI assistants and make them measurable: does the bot find the right answer, and how do we know?
 About two years of professional experience building production chatbots for enterprise and
 public-sector clients (Python, Rasa, Docker, API integrations). Since then: RAG with evaluation,
 and hands-on infrastructure (GPU monitoring, Prometheus/Grafana, Kubernetes basics).
 
-Open to roles in **AI engineering, LLM evaluation / QA and conversational AI** in Germany or remote.
+Open to roles in **AI engineering, LLM evaluation / QA and conversational AI** anywhere in Germany (happy to relocate) or remote.
 
 **Languages:** English (C1) · German (B1, B2 exam in January 2027) · Greek (native)
 
